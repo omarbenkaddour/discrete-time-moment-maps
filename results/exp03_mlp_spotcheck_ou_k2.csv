@@ -1,0 +1,7 @@
+rep,model,skill
+rooted,Affine,0.0946914182096589
+rooted,MLP,0.24057897117457072
+rooted,Persistence,0.0
+raw,Affine,0.29727654388885066
+raw,MLP,-2.4249724530848327
+raw,Persistence,0.0

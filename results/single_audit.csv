@@ -1,0 +1,9 @@
+case,n,violations,nonfinite,ever_clipped,closure_ever_frozen,rate
+original_single_exp01,86832,13513,0,13869,2613,15.562235120692833
+original_single_exp01_raw,57888,7275,0,0,0,12.567371475953566
+original_single_exp03,540288,26596,0,648,0,4.92255981994788
+original_single_exp05,135072,4950,0,119,0,3.6647121535181237
+original_single_exp06_recursive,4824,136,0,0,0,2.8192371475953566
+original_single_exp07,9648,0,0,0,0,0.0
+original_single_exp08,38592,4768,0,1056,0,12.354892205638475
+original_single_mlp_control,4824,0,0,0,0,0.0

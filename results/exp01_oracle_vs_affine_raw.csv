@@ -1,0 +1,49 @@
+system,K,variant,model,selected,mean_raw_macro_ratio,mean_raw_macro_skill
+OU,2,raw_inc,Affine|raw_inc,{'alpha': 1e-10},0.7063741333516897,0.29362586664831036
+OU,2,raw_inc,Oracle,{},0.7073646832571336,0.29263531674286625
+OU,2,raw_inc,Persistence,{},1.0,0.0
+OU,2,raw_std_inc,Affine|raw_std_inc,{'alpha': 1e-10},0.7063741332794606,0.29362586672053936
+OU,2,raw_std_inc,Oracle,{},0.7073646832571336,0.2926353167428664
+OU,2,raw_std_inc,Persistence,{},1.0,0.0
+OU,4,raw_inc,Affine|raw_inc,{'alpha': 0.0001},0.757375789644693,0.242624210355307
+OU,4,raw_inc,Oracle,{},0.7270413798858096,0.2729586201141904
+OU,4,raw_inc,Persistence,{},1.0,0.0
+OU,4,raw_std_inc,Affine|raw_std_inc,{'alpha': 1e-10},0.7552626984291474,0.24473730157085258
+OU,4,raw_std_inc,Oracle,{},0.7270413798858102,0.2729586201141899
+OU,4,raw_std_inc,Persistence,{},1.0,0.0
+OU,6,raw_inc,Affine|raw_inc,{'alpha': 0.01},3.2305736366745443,-2.2305736366745443
+OU,6,raw_inc,Oracle,{},0.7386272655698922,0.26137273443010767
+OU,6,raw_inc,Persistence,{},1.0,0.0
+OU,6,raw_std_inc,Affine|raw_std_inc,{'alpha': 1e-10},3.5003964873569493,-2.5003964873569493
+OU,6,raw_std_inc,Oracle,{},0.7386272655698893,0.26137273443011055
+OU,6,raw_std_inc,Persistence,{},1.0,0.0
+OU,8,raw_inc,Affine|raw_inc,{'alpha': 0.01},23.91769562599496,-22.91769562599496
+OU,8,raw_inc,Oracle,{},0.741552983620884,0.25844701637911605
+OU,8,raw_inc,Persistence,{},1.0,0.0
+OU,8,raw_std_inc,Affine|raw_std_inc,{'alpha': 1e-10},38.412516835693914,-37.412516835693914
+OU,8,raw_std_inc,Oracle,{},0.7415529836208614,0.25844701637913864
+OU,8,raw_std_inc,Persistence,{},1.0,0.0
+ForcedOU,2,raw_inc,Affine|raw_inc,{'alpha': 1e-10},0.853696201175242,0.146303798824758
+ForcedOU,2,raw_inc,Oracle,{},0.007852449234704363,0.9921475507652957
+ForcedOU,2,raw_inc,Persistence,{},1.0,0.0
+ForcedOU,2,raw_std_inc,Affine|raw_std_inc,{'alpha': 1e-10},0.8536962011751479,0.14630379882485203
+ForcedOU,2,raw_std_inc,Oracle,{},0.007852449234704401,0.9921475507652955
+ForcedOU,2,raw_std_inc,Persistence,{},1.0,0.0
+ForcedOU,4,raw_inc,Affine|raw_inc,{'alpha': 0.01},0.895991273249929,0.10400872675007088
+ForcedOU,4,raw_inc,Oracle,{},0.00944984342611086,0.9905501565738892
+ForcedOU,4,raw_inc,Persistence,{},1.0,0.0
+ForcedOU,4,raw_std_inc,Affine|raw_std_inc,{'alpha': 0.01},0.8959915411936574,0.1040084588063425
+ForcedOU,4,raw_std_inc,Oracle,{},0.009449843426110861,0.9905501565738892
+ForcedOU,4,raw_std_inc,Persistence,{},1.0,0.0
+ForcedOU,6,raw_inc,Affine|raw_inc,{'alpha': 0.01},0.8717523548818906,0.12824764511810946
+ForcedOU,6,raw_inc,Oracle,{},0.011337404146163074,0.988662595853837
+ForcedOU,6,raw_inc,Persistence,{},1.0,0.0
+ForcedOU,6,raw_std_inc,Affine|raw_std_inc,{'alpha': 0.01},0.8722611425634114,0.12773885743658867
+ForcedOU,6,raw_std_inc,Oracle,{},0.011337404146163061,0.988662595853837
+ForcedOU,6,raw_std_inc,Persistence,{},1.0,0.0
+ForcedOU,8,raw_inc,Affine|raw_inc,{'alpha': 0.01},0.8659428242560434,0.13405717574395654
+ForcedOU,8,raw_inc,Oracle,{},0.0137962218980336,0.9862037781019665
+ForcedOU,8,raw_inc,Persistence,{},1.0,0.0
+ForcedOU,8,raw_std_inc,Affine|raw_std_inc,{'alpha': 0.01},0.8663807729708227,0.13361922702917725
+ForcedOU,8,raw_std_inc,Oracle,{},0.013796221898033582,0.9862037781019665
+ForcedOU,8,raw_std_inc,Persistence,{},1.0,0.0
