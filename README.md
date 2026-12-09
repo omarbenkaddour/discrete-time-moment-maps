@@ -1,6 +1,6 @@
 # Discrete-Time Moment Maps
 
-Code accompanying [*Discrete-Time Forecasting of Moment Dynamics: State Sufficiency, Functional Form, and Realizability*](paper.pdf).
+Code accompanying [*Learning Discrete-Time Moment Maps: State Sufficiency, Functional Form, and Realizability*](paper.pdf).
 
 O. Ben Kaddour, S. Zaharia, A. Yang, A. Wu, and V.M. Preciado 
 
